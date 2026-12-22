@@ -1,10 +1,49 @@
 ---
 layout: archive
-title: "Publications"
-permalink: /publications/
+title: "Research"
+permalink: /research/
+redirect_from:
+  - /publications/
 author_profile: true
 ---
 
+<style>
+  .pub { margin: 0 0 1.75em 0; }
+  .pub__title { font-weight: bold; margin: 0 0 0.2em 0; }
+  .pub__authors, .pub__venue { margin: 0 0 0.2em 0; font-size: 0.9em; }
+  .pub__venue { font-style: italic; }
+  .pub__desc { margin: 0.3em 0; font-size: 0.85em; color: #555; }
+  .pub__links a {
+    display: inline-block; margin: 0.25em 0.4em 0 0; padding: 0.1em 0.6em;
+    font-size: 0.75em; border: 1px solid #52adc8; border-radius: 4px; text-decoration: none;
+  }
+  .pub__links a:hover { background: #52adc8; color: #fff; }
+</style>
+
+<div class="pub">
+  <p class="pub__title">Towards Quantifying Long-Range Interactions in Graph Machine Learning: a Large Graph Dataset and a Measurement</p>
+  <p class="pub__authors"><strong>Huidong Liang</strong>, Haitz Sáez de Ocáriz Borde, Baskaran Sripathmanathan, Michael Bronstein, Xiaowen Dong</p>
+  <p class="pub__venue">International Conference on Learning Representations (ICLR), 2026</p>
+  <p class="pub__desc"><strong>TL;DR:</strong> City-Networks, a large road-network graph dataset that truly needs long-range information, plus a Jacobian-based measure of how far a GNN looks.</p>
+  <p class="pub__links">
+    <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/3acb49252187efa352a1ae0e4b066ced-Abstract-Conference.html">Paper</a>
+    <a href="https://github.com/LeonResearch/City-Networks">Code</a>
+    <a href="https://pytorch-geometric.readthedocs.io/en/latest/generated/torch_geometric.datasets.CityNetwork.html">PyG Dataset</a>
+    <a href="https://pytorch-geometric.readthedocs.io/en/latest/modules/utils.html#torch_geometric.utils.total_influence">PyG Utils</a>
+  </p>
+</div>
+
+<div class="pub">
+  <p class="pub__title">Bayesian Optimization of Functions over Node Subsets in Graphs</p>
+  <p class="pub__authors"><strong>Huidong Liang</strong>, Xingchen Wan, Xiaowen Dong</p>
+  <p class="pub__venue">Advances in Neural Information Processing Systems (NeurIPS), 2024</p>
+  <p class="pub__desc"><strong>TL;DR:</strong> GraphComBO, a Bayesian optimization framework for finding the best node subsets in large, unknown graphs with few function evaluations.</p>
+  <p class="pub__links">
+    <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/437cd2749391ad40f67e4dd1d87c4596-Abstract-Conference.html">Paper</a>
+    <a href="https://github.com/LeonResearch/GraphComBO">Code</a>
+  </p>
+</div>
+
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can find my publications on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <div class="wordwrap">You can find all my publications on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
